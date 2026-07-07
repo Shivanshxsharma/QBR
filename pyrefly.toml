@@ -1,0 +1,7 @@
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
+extra-paths = [
+    "qbr-copilot",
+]

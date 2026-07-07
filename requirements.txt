@@ -1,0 +1,3 @@
+adk
+pandas
+python-dotenv

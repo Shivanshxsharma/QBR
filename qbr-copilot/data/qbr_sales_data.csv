@@ -1,0 +1,61 @@
+date,region,product_category,revenue,units_sold,customer_segment
+2025-01-15,North America,Software,125000.00,320,Enterprise
+2025-01-22,EMEA,Hardware,87000.50,145,Mid-Market
+2025-01-30,APAC,Services,43000.00,89,SMB
+2025-02-10,North America,Hardware,98000.00,210,Mid-Market
+2025-02-18,EMEA,Software,112000.75,290,Enterprise
+2025-02-25,APAC,Hardware,56000.00,130,SMB
+2025-03-05,North America,Services,67000.00,155,Enterprise
+2025-03-12,EMEA,Services,52000.25,110,Mid-Market
+2025-03-20,APAC,Software,73000.00,185,SMB
+2025-03-28,North America,Software,140000.00,365,Enterprise
+2025-04-08,EMEA,Hardware,91000.00,160,Mid-Market
+2025-04-15,APAC,Services,38000.50,72,SMB
+2025-04-22,North America,Software,133000.00,340,Enterprise
+2025-04-30,EMEA,Software,118000.00,310,Enterprise
+2025-05-07,APAC,Hardware,61000.00,140,Mid-Market
+2025-05-14,North America,Hardware,105000.00,225,Mid-Market
+2025-05-21,EMEA,Services,58000.75,125,SMB
+2025-05-28,APAC,Software,79000.00,200,SMB
+2025-06-04,North America,Services,72000.00,165,Enterprise
+2025-06-11,EMEA,Hardware,95000.00,175,Mid-Market
+2025-06-18,APAC,Services,41000.00,85,SMB
+2025-06-25,North America,Software,148000.00,385,Enterprise
+2025-07-03,EMEA,Software,121000.50,315,Enterprise
+2025-07-10,APAC,Hardware,65000.00,150,Mid-Market
+2025-07-17,North America,Hardware,110000.00,240,Mid-Market
+2025-07-24,EMEA,Services,55000.00,115,SMB
+2025-07-31,APAC,Software,82000.00,210,SMB
+2025-08-07,North America,Services,75000.00,170,Enterprise
+2025-08-14,EMEA,Hardware,99000.25,185,Mid-Market
+2025-08-18,APAC,Services,44000.00,92,SMB
+2025-08-25,North America,Software,155000.00,400,Enterprise
+2025-09-02,EMEA,Software,126000.00,330,Enterprise
+2025-09-09,APAC,Hardware,69000.00,158,Mid-Market
+2025-09-16,North America,Hardware,115000.00,250,Mid-Market
+2025-09-23,EMEA,Services,62000.50,135,SMB
+2025-09-30,APAC,Software,86000.00,220,SMB
+2025-10-07,North America,Services,78000.00,180,Enterprise
+2025-10-14,EMEA,Hardware,103000.00,195,Mid-Market
+2025-10-21,APAC,Services,46000.75,95,SMB
+2025-10-28,North America,Software,162000.00,420,Enterprise
+2025-11-04,EMEA,Software,131000.00,345,Enterprise
+2025-11-11,APAC,Hardware,72000.00,165,Mid-Market
+2025-11-18,North America,Hardware,120000.00,260,Mid-Market
+2025-11-25,EMEA,Services,65000.00,140,SMB
+2025-12-02,APAC,Software,91000.00,235,SMB
+2025-12-09,North America,Services,83000.00,190,Enterprise
+2025-12-16,EMEA,Hardware,108000.50,205,Mid-Market
+2025-12-23,APAC,Services,49000.00,100,SMB
+2025-12-28,North America,Software,170000.00,440,Enterprise
+2025-01-05,North America,Software,119000.00,305,Mid-Market
+2025-02-14,EMEA,Hardware,82000.00,138,SMB
+2025-03-15,APAC,Software,68000.00,172,Enterprise
+2025-04-20,North America,Services,64000.00,148,SMB
+2025-05-25,EMEA,Software,107000.00,275,Mid-Market
+2025-06-30,APAC,Hardware,58000.50,132,Enterprise
+2025-07-28,North America,Hardware,102000.00,218,SMB
+2025-08-22,EMEA,Services,51000.00,108,Enterprise
+2025-09-19,APAC,Software,77000.00,195,Mid-Market
+2025-10-15,North America,Services,71000.00,162,Mid-Market
+2025-11-20,EMEA,Hardware,96000.00,180,Enterprise

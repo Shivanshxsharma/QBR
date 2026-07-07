@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QBR Executive Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-sidebar: #0f172a;
+            --text-main: #334155;
+            --text-muted: #64748b;
+            --accent: #3b82f6;
+            --positive: #10b981;
+            --negative: #ef4444;
+            --neutral: #94a3b8;
+        }
+        body {
+            margin: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .sidebar {
+            width: 260px;
+            background-color: var(--bg-sidebar);
+            color: #fff;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+        }
+        .sidebar h1 { margin-top: 0; font-size: 1.5rem; letter-spacing: -0.02em; }
+        .overview { font-size: 0.9rem; line-height: 1.6; color: #cbd5e1; margin-top: 2rem; }
+        
+        .main-content {
+            flex: 1;
+            padding: 2rem 3rem;
+            overflow-y: auto;
+        }
+        
+        .header {
+            margin-bottom: 2rem;
+        }
+        .header h2 { margin: 0; font-size: 1.8rem; font-weight: 600; }
+        
+        /* KPI Cards */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .kpi-card {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .kpi-label { font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; margin-bottom: 0.5rem; }
+        .kpi-value { font-size: 2rem; font-weight: 700; margin: 0; }
+        .kpi-subtext { font-size: 0.85rem; margin-top: 0.5rem; }
+        .positive { color: var(--positive); }
+        .negative { color: var(--negative); }
+        .neutral { color: var(--neutral); }
+        
+        /* Layout Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 1.5rem;
+        }
+        
+        /* Charts */
+        .chart-card {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            margin-bottom: 1.5rem;
+        }
+        .chart-card h3 { margin-top: 0; font-size: 1.1rem; color: var(--text-main); margin-bottom: 1rem; }
+        
+        /* Insights Panel */
+        .insights-panel {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            height: fit-content;
+        }
+        .insights-panel h3 { margin-top: 0; font-size: 1.1rem; color: var(--text-main); margin-bottom: 1rem; }
+        .insights-panel ul { padding-left: 1.2rem; margin: 0; }
+        .insights-panel li { margin-bottom: 1rem; font-size: 0.95rem; line-height: 1.5; color: var(--text-muted); }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1>QBR Copilot</h1>
+        <div class="overview">
+            <strong>Executive Overview</strong><br><br>
+            The quarter presented a mixed revenue landscape. While the Enterprise customer segment and Services product category demonstrated significant growth, a notable decline in revenue was observed across the SMB and Mid-Market customer segments, as well as the Software and Hardware product categories. The most substantial revenue decrease was experienced within the SMB segment.
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h2>Business Performance Dashboard</h2>
+        </div>
+
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-label">Total Material Impact</div>
+                <div class="kpi-value neutral">$0</div>
+                <div class="kpi-subtext">Across flagged dimensions</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Top Growth Mover</div>
+                <div class="kpi-value neutral">$0</div>
+                <div class="kpi-subtext">N/A</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Largest Contraction</div>
+                <div class="kpi-value neutral">$0</div>
+                <div class="kpi-subtext">N/A</div>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="charts-column">
+                <div class="chart-card">
+                    <h3>Performance by Top Dimensions</h3>
+                    <canvas id="barChart" height="100"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Aggregate Trend (Prior vs Current)</h3>
+                    <canvas id="lineChart" height="70"></canvas>
+                </div>
+            </div>
+            
+            <div class="insights-panel">
+                <h3>Recommended Actions</h3>
+                <ul>
+                    <li>Investigate the root causes of the significant decline in SMB revenue and formulate targeted strategies to re-engage and acquire new customers in this segment.</li><li>Analyze the factors contributing to the revenue decrease in the Software and Hardware product categories and implement corrective measures, which may include enhanced marketing efforts, product improvements, or revised pricing strategies.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Bar Chart (Dimension Comparison)
+        const barCtx = document.getElementById('barChart').getContext('2d');
+        new Chart(barCtx, {
+            type: 'bar',
+            data: {
+                labels: [],
+                datasets: [
+                    {
+                        label: 'Prior Period',
+                        data: [],
+                        backgroundColor: '#cbd5e1',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Current Period',
+                        data: [],
+                        backgroundColor: '#3b82f6',
+                        borderRadius: 4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                plugins: { legend: { position: 'top' } },
+                scales: { y: { beginAtZero: true } }
+            }
+        });
+
+        // Line Chart (Aggregate Trend)
+        const lineCtx = document.getElementById('lineChart').getContext('2d');
+        new Chart(lineCtx, {
+            type: 'line',
+            data: {
+                labels: ['Prior Period', 'Current Period'],
+                datasets: [{
+                    label: 'Aggregate Analyzed Metric',
+                    data: [0, 0],
+                    borderColor: '#10b981',
+                    backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.3
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: { legend: { display: false } },
+                scales: { y: { beginAtZero: false } }
+            }
+        });
+    </script>
+</body>
+</html>
